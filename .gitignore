@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if any)
+node_modules/
+
+# App secrets
+.env
+*.env
+
+# Build artifacts
+dist/
+build/
+
+# in project root
+echo "# MindSpark — IdeaGen" > README.md
+cat > .gitignore <<EOF
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Node / build
+node_modules/
+dist/
+build/
+EOF
